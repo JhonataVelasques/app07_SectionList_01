@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "nome": "Maria",
+    "curso": "ADS",
+    "cpf": "123.456.789-00",
+    "nascimento": "10/01/1986",
+    "ano": "2022"
+  },
+  {
+    "id": "2",
+    "nome": "João",
+    "curso": "ADS",
+    "cpf": "234.567.890-11",
+    "nascimento": "15/03/1990",
+    "ano": "2023"
+  },
+  {
+    "id": "3",
+    "nome": "Pedro",
+    "curso": "Info",
+    "cpf": "345.678.901-22",
+    "nascimento": "22/07/1995",
+    "ano": "2021"
+  },
+  {
+    "id": "4",
+    "nome": "Ana",
+    "curso": "ESOFT",
+    "cpf": "456.789.012-33",
+    "nascimento": "05/11/1988",
+    "ano": "2024"
+  },
+  {
+    "id": "5",
+    "nome": "Carlos",
+    "curso": "Info",
+    "cpf": "567.890.123-44",
+    "nascimento": "30/12/1992",
+    "ano": "2023"
+  },
+  {
+    "id": "6",
+    "nome": "Beatriz",
+    "curso": "ADS",
+    "cpf": "678.901.234-55",
+    "nascimento": "18/06/1989",
+    "ano": "2022"
+  }
+]
